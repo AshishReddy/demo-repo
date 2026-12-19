@@ -1,0 +1,17 @@
+apiVersion: machineconfiguration.openshift.io/v1
+kind: MachineConfig
+metadata:
+  labels:
+    machineconfiguration.openshift.io/role: master
+  name: 72-example-config-Worker
+spec:
+  config:
+    ignition:
+      version: 3.2.0
+    storage:
+      files:
+        - path: /etc/example-config-worker`
+          mode: 420
+          overwrite: true
+          contents:
+            source: 'data:,example%20content%20on%20Worker'
