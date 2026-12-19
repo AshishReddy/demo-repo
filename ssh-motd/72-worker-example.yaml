@@ -2,7 +2,7 @@ apiVersion: machineconfiguration.openshift.io/v1
 kind: MachineConfig
 metadata:
   labels:
-    machineconfiguration.openshift.io/role: master
+    kubernetes.io/hostname=cluster01
   name: 72-example-config-Worker
 spec:
   config:
