@@ -1,0 +1,3 @@
+resources: 
+ - 72-master-example.yaml
+ - 72-worker-example.yaml
