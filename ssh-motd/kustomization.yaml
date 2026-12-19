@@ -1,3 +1,2 @@
 resources: 
- - 72-master-example.yaml
- - 72-worker-example.yaml
+ - 71-master-ssh-motd.yaml
